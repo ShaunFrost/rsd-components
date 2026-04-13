@@ -20,6 +20,7 @@
     "typecheck": "tsc --noEmit",
     "prepublishOnly": "npm run typecheck && npm run build"
   },
+  "publishConfig": {"registry": "https://registry.npmjs.org"},
   "keywords": [],
   "author": "Rasesh",
   "license": "MIT",
